@@ -1,0 +1,16 @@
+{
+ "name": "gen_gan",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no improvement",
+ "metric": "FD",
+ "value": 139.8933,
+ "chance": 584.4215,
+ "first10_loss": 1.92299,
+ "last10_loss": 1.46662,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "date": "2026-12-14 08:24",
+ "notes": "steps 10000/10000, FD curve [131.7, 170.7, 166.4, 139.9]"
+}
